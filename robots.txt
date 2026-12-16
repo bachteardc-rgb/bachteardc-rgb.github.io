@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /hwaeom/admin.html
+
+Sitemap: https://bachteardc-rgb.github.io/hwaeom/sitemap.xml
